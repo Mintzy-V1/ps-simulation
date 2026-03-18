@@ -1,0 +1,14 @@
+﻿.next/types/validator.ts(71,39): error TS2306: File 'C:/Users/Hp/Desktop/mintzy-simulation/ps-simulation/app/simulation/page.tsx' is not a module.
+app/page.tsx(38,48): error TS2322: Type 'Dispatch<SetStateAction<Date>>' is not assignable to type '((date: Date | null, event?: MouseEvent<HTMLElement, MouseEvent> | KeyboardEvent<HTMLElement> | undefined) => void) | ((date: [...], event?: MouseEvent<...> | ... 1 more ... | undefined) => void) | ((dates: Date[] | null, event?: MouseEvent<...> | ... 1 more ... | undefined) => void) | undefined'.
+  Type 'Dispatch<SetStateAction<Date>>' is not assignable to type '(date: Date | null, event?: MouseEvent<HTMLElement, MouseEvent> | KeyboardEvent<HTMLElement> | undefined) => void'.
+    Types of parameters 'value' and 'date' are incompatible.
+      Type 'Date | null' is not assignable to type 'SetStateAction<Date>'.
+        Type 'null' is not assignable to type 'SetStateAction<Date>'.
+app/page.tsx(42,46): error TS2322: Type 'Dispatch<SetStateAction<Date>>' is not assignable to type '((date: Date | null, event?: MouseEvent<HTMLElement, MouseEvent> | KeyboardEvent<HTMLElement> | undefined) => void) | ((date: [...], event?: MouseEvent<...> | ... 1 more ... | undefined) => void) | ((dates: Date[] | null, event?: MouseEvent<...> | ... 1 more ... | undefined) => void) | undefined'.
+  Type 'Dispatch<SetStateAction<Date>>' is not assignable to type '(date: Date | null, event?: MouseEvent<HTMLElement, MouseEvent> | KeyboardEvent<HTMLElement> | undefined) => void'.
+    Types of parameters 'value' and 'date' are incompatible.
+      Type 'Date | null' is not assignable to type 'SetStateAction<Date>'.
+        Type 'null' is not assignable to type 'SetStateAction<Date>'.
+components/SimulationPlayer.tsx(5,24): error TS2306: File 'C:/Users/Hp/Desktop/mintzy-simulation/ps-simulation/components/PriceChart.tsx' is not a module.
+components/SimulationPlayer.tsx(6,28): error TS2306: File 'C:/Users/Hp/Desktop/mintzy-simulation/ps-simulation/components/PredictionCard.tsx' is not a module.
+components/SimulationPlayer.tsx(7,23): error TS2306: File 'C:/Users/Hp/Desktop/mintzy-simulation/ps-simulation/components/LiveStats.tsx' is not a module.
