@@ -117,5 +117,8 @@ export default function PriceChart({ data, currentIndex }: PriceChartProps) {
         </span>
       </motion.div>
     </div>
+
+
+// asdfasdfasdfadsfas
   );
 }

@@ -18,6 +18,9 @@ export default function PnLCharts({ data }: { data: any[] }) {
     });
   }, [data]);
 
+
+  //asdasdfasf
+
   return (
     <div className="flex flex-col gap-8">
       {/* Daily P&L Bar Chart */}

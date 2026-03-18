@@ -85,6 +85,7 @@ export default function PredictionCard({ current }: PredictionCardProps) {
           </motion.div>
         )}
       </div>
+      {/* sdasdasdfadsfas */}
     </motion.div>
   );
 }
