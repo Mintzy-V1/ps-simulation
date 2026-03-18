@@ -3,7 +3,7 @@ import { useEffect, useState, use } from 'react';
 import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
-import PnLCharts from '../../../components/PnLCharts';
+import SimulationPlayer from '@/components/SimulationPlayer';
 
 export default function SimulationPage(props: { params: Promise<{ ticker: string }> }) {
   const searchParams = useSearchParams();
@@ -36,16 +36,15 @@ export default function SimulationPage(props: { params: Promise<{ ticker: string
   }
 
   return (
-    <div className="min-h-screen bg-[#1c1c1c] text-white p-8 font-sans">
-      <div className="max-w-6xl mx-auto">
+    <div className="min-h-screen bg-[#1c1c1c] text-white p-8 font-sans overflow-x-hidden">
+      <div className="max-w-7xl mx-auto">
         <Link href="/" className="inline-flex items-center text-zinc-400 hover:text-white mb-6 transition-colors">
           <ArrowLeft className="mr-2" size={20} /> Back to Simulator
         </Link>
+        <h1 className="text-3xl font-bold tracking-tight">{ticker} Live Simulation</h1>
+        <p className="text-zinc-400 text-sm mb-6 tracking-widest">{start} to {end} • {data.length} trades</p>
         
-        <h1 className="text-3xl font-bold mb-2 tracking-tight">{ticker} Simulation Results</h1>
-        <p className="text-zinc-400 text-sm mb-10 tracking-widest">{start} to {end} • {data.length} trades</p>
-        
-        <PnLCharts data={data} />
+        <SimulationPlayer data={data} />
       </div>
     </div>
   );

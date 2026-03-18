@@ -2,21 +2,26 @@
 import { useMemo } from 'react';
 import { BarChart, Bar, Cell, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, ReferenceLine } from 'recharts';
 
-export default function PnLCharts({ data }: { data: any[] }) {
+export default function PnLCharts({ data, currentIndex }: { data: any[], currentIndex?: number }) {
   const chartData = useMemo(() => {
     let cumulative = 0;
-    return data.map((d) => {
+    return data.map((d, index) => {
+      const displayDate = new Date(d.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+      
+      if (currentIndex !== undefined && index > currentIndex) {
+        return { ...d, pnl: null, cumPnl: null, displayDate };
+      }
+      
       const pnl = Number(d.trade_pnl_pct || 0);
       cumulative += pnl;
       return {
         ...d,
         pnl,
         cumPnl: cumulative,
-        // Short format for x-axis e.g "Jan 19"
-        displayDate: new Date(d.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })
+        displayDate
       };
     });
-  }, [data]);
+  }, [data, currentIndex]);
 
 
   //asdasdfasf
